@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Tribly 🚀</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #0f172a, #022c22);
+  color: white;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #a3e635;
+}
+
+form {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+input, select, textarea {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #84cc16;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #65a30d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Join Tribly 🚀</h1>
+
+  <form action="submit.php" method="POST">
+
+    <input type="text" name="name" placeholder="الاسم الكامل" required>
+
+    <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+
+    <input type="text" name="phone" placeholder="رقم الهاتف">
+
+    <input type="text" name="location" placeholder="الدولة / المدينة">
+
+    <select name="role">
+      <option>اختار الوظيفة</option>
+      <option>Developer</option>
+      <option>Designer</option>
+      <option>Marketing</option>
+      <option>Content Creator</option>
+      <option>Community Manager</option>
+    </select>
+
+    <select name="experience">
+      <option>مستوى الخبرة</option>
+      <option>مبتدئ</option>
+      <option>متوسط</option>
+      <option>محترف</option>
+    </select>
+
+    <textarea name="skills" placeholder="اكتب مهاراتك"></textarea>
+
+    <textarea name="why" placeholder="ليه عايز تنضم لـ Tribly؟"></textarea>
+
+    <select name="hours">
+      <option>ساعات العمل يوميًا</option>
+      <option>1-2 ساعات</option>
+      <option>3-5 ساعات</option>
+      <option>+5 ساعات</option>
+    </select>
+
+    <button type="submit">Submit 🚀</button>
+
+  </form>
+</div>
+
+</body>
+</html>
